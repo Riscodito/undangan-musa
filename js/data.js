@@ -128,7 +128,7 @@ const INVITATION_DATA = {
   qrisImage: "",
 
   /* Nomor WhatsApp tujuan RSVP & konfirmasi transfer (format 62..., DUMMY) */
-  whatsapp: "085732248721",
+  whatsapp: "6285732248721",
 
   /* Volume musik latar (0.0 – 1.0) */
   musicVolume: 0.7,
